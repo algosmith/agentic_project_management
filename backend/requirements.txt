@@ -1,0 +1,63 @@
+# Backend dependencies for Agentic Primavera EPPM
+
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+asyncpg
+alembic
+psycopg2-binary
+
+# Data Validation
+pydantic
+pydantic-settings
+email-validator
+
+# AI/ML
+openai
+anthropic
+langchain
+langchain-openai
+langchain-anthropic
+tiktoken
+
+# NLP
+spacy
+python-dateutil
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# Utilities
+python-dotenv
+aiofiles
+httpx
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+httpx
+
+# Logging & Monitoring
+structlog
+python-json-logger
+
+# Caching
+redis
+aioredis
+
+# Task Queue (optional)
+celery
+
+# Development
+black
+flake8
+mypy
+isort
+
